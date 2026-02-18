@@ -24,7 +24,6 @@ class LinkedList():
             while c.next!=None:
                 c = c.next
             c.next = a
-#گره شامل y رو به بعد از گره شامل x اضاقه میکنیم
     def insert_after(self, x, y):
         if self.head is None:
             print("LinkedList is empty")

@@ -54,3 +54,6 @@ class stack():
             for i in reversed(self.stack):
                 print(i)
     
+    
+    
+    

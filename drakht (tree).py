@@ -83,9 +83,7 @@ def build_tree(preorder, inorder):
 def invert_tree(root):
     if root is None:
         return None
-    # جابجایی فرزندان
     root.left, root.right = root.right, root.left
-    # ادامه بازگشتی برای سطوح پایین‌تر
     invert_tree(root.left)
     invert_tree(root.right)
     return root
